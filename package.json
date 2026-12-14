@@ -1,0 +1,16 @@
+{
+  "name": "compositional-tape-learning-pilot",
+  "version": "0.7.1",
+  "private": true,
+  "description": "One-dimensional tape learning task: one practice and ten regular trials with eight reveals each.",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "vendor": "node scripts/vendor.cjs",
+    "postinstall": "node scripts/vendor.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "test:browser": "node tests/browser-smoke.cjs"
+  },
+  "dependencies": {
+    "jspsych": "8.3.0"
+  }
+}

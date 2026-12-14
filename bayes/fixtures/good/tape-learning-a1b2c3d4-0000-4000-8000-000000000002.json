@@ -1,0 +1,5583 @@
+{
+  "schema_version": "4.0.0",
+  "experiment_version": "0.7.1",
+  "jspsych_version": "8.3.0",
+  "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+  "participant_id": "P-EDGES",
+  "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002",
+  "config": {
+    "version": "0.7.1",
+    "tapeLength": 20,
+    "regularTrials": 10,
+    "revealFraction": 0.4,
+    "testPairs": 3,
+    "valueMin": 0,
+    "valueMax": 10,
+    "maxExamples": 8
+  },
+  "schedule": [
+    {
+      "condition": "practice",
+      "rule": null,
+      "values": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "id": "practice",
+      "isPractice": true,
+      "trialNumber": 0,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:0"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        7,
+        6,
+        8,
+        3,
+        7,
+        8,
+        9,
+        5,
+        7,
+        8,
+        8,
+        2,
+        8,
+        9,
+        0,
+        10,
+        4,
+        2,
+        1,
+        8
+      ],
+      "id": "trial-1",
+      "isPractice": false,
+      "trialNumber": 1,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:1"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        2,
+        2,
+        8,
+        4,
+        2,
+        6,
+        4,
+        9,
+        2,
+        4,
+        9,
+        6,
+        10,
+        6,
+        5,
+        4,
+        1,
+        3,
+        10,
+        8
+      ],
+      "id": "trial-2",
+      "isPractice": false,
+      "trialNumber": 2,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:2"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        1,
+        5,
+        10,
+        2,
+        5,
+        0,
+        10,
+        2,
+        8,
+        8,
+        3,
+        10,
+        8,
+        8,
+        7,
+        8,
+        8,
+        7,
+        0,
+        5
+      ],
+      "id": "trial-3",
+      "isPractice": false,
+      "trialNumber": 3,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:3"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        9,
+        1,
+        5,
+        9,
+        3,
+        5,
+        7,
+        2,
+        9,
+        5,
+        8,
+        5,
+        5,
+        3,
+        4,
+        10,
+        1,
+        3,
+        7,
+        7
+      ],
+      "id": "trial-4",
+      "isPractice": false,
+      "trialNumber": 4,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:4"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        3,
+        0,
+        10,
+        2,
+        3,
+        6,
+        8,
+        0,
+        9,
+        3,
+        1,
+        7,
+        3,
+        1,
+        10,
+        9,
+        7,
+        7,
+        0,
+        6
+      ],
+      "id": "trial-5",
+      "isPractice": false,
+      "trialNumber": 5,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:5"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        2,
+        0,
+        8,
+        3,
+        10,
+        5,
+        10,
+        1,
+        3,
+        5,
+        3,
+        1,
+        4,
+        0,
+        9,
+        9,
+        9,
+        3,
+        8,
+        2
+      ],
+      "id": "trial-6",
+      "isPractice": false,
+      "trialNumber": 6,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:6"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        0,
+        2,
+        10,
+        9,
+        5,
+        4,
+        5,
+        10,
+        5,
+        0,
+        5,
+        10,
+        1,
+        4,
+        4,
+        1,
+        8,
+        7,
+        6,
+        6
+      ],
+      "id": "trial-7",
+      "isPractice": false,
+      "trialNumber": 7,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:7"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        8,
+        7,
+        8,
+        6,
+        7,
+        4,
+        9,
+        4,
+        3,
+        7,
+        3,
+        10,
+        1,
+        10,
+        9,
+        4,
+        4,
+        10,
+        10,
+        0
+      ],
+      "id": "trial-8",
+      "isPractice": false,
+      "trialNumber": 8,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:8"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        7,
+        0,
+        0,
+        9,
+        8,
+        0,
+        3,
+        8,
+        7,
+        0,
+        7,
+        8,
+        5,
+        3,
+        1,
+        3,
+        1,
+        9,
+        1,
+        6
+      ],
+      "id": "trial-9",
+      "isPractice": false,
+      "trialNumber": 9,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:9"
+    },
+    {
+      "condition": "random",
+      "rule": null,
+      "values": [
+        0,
+        9,
+        3,
+        4,
+        5,
+        6,
+        3,
+        4,
+        9,
+        0,
+        1,
+        7,
+        9,
+        5,
+        5,
+        10,
+        1,
+        2,
+        6,
+        8
+      ],
+      "id": "trial-10",
+      "isPractice": false,
+      "trialNumber": 10,
+      "trialCount": 10,
+      "tapeLength": 20,
+      "maxExamples": 8,
+      "testPairs": 3,
+      "seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:10"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "practice",
+      "is_practice": true,
+      "trial_number": 0,
+      "condition": "practice",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:0",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        0,
+        19,
+        3,
+        16,
+        7,
+        12,
+        1,
+        10
+      ],
+      "revealed_values": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            8,
+            18
+          ],
+          "displayed_positions": [
+            9,
+            19
+          ],
+          "likelihood_a_higher": 50,
+          "slider_start": 50,
+          "adjustments": 0,
+          "actual_values": [
+            5,
+            5
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 1500
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            9,
+            11
+          ],
+          "displayed_positions": [
+            10,
+            12
+          ],
+          "likelihood_a_higher": 70,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            5
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            13,
+            15
+          ],
+          "displayed_positions": [
+            14,
+            16
+          ],
+          "likelihood_a_higher": 30,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            5
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 8700,
+      "rt": 15700,
+      "started_at": "2026-12-01T15:00:01.000Z",
+      "completed_at": "2026-12-01T15:00:16.700Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:00:01.700Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:00:02.400Z",
+          "position": 0,
+          "displayed_position": 1,
+          "value": 5,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:00:03.100Z",
+          "position": 19,
+          "displayed_position": 20,
+          "value": 5,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:00:03.800Z",
+          "position": 3,
+          "displayed_position": 4,
+          "value": 5,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:00:04.500Z",
+          "position": 16,
+          "displayed_position": 17,
+          "value": 5,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:00:05.200Z",
+          "position": 7,
+          "displayed_position": 8,
+          "value": 5,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:00:05.900Z",
+          "position": 12,
+          "displayed_position": 13,
+          "value": 5,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:00:06.600Z",
+          "position": 1,
+          "displayed_position": 2,
+          "value": 5,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:00:07.300Z",
+          "position": 10,
+          "displayed_position": 11,
+          "value": 5,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:00:08.000Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9200,
+          "timestamp": "2026-12-01T15:00:10.200Z",
+          "pair_index": 0,
+          "positions": [
+            8,
+            18
+          ],
+          "displayed_positions": [
+            9,
+            19
+          ],
+          "likelihood_a_higher": 50,
+          "slider_start": 50,
+          "adjustments": 0,
+          "actual_values": [
+            5,
+            5
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 1500
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:00:10.900Z",
+          "pair_index": 1,
+          "value": 70
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12100,
+          "timestamp": "2026-12-01T15:00:13.100Z",
+          "pair_index": 1,
+          "positions": [
+            9,
+            11
+          ],
+          "displayed_positions": [
+            10,
+            12
+          ],
+          "likelihood_a_higher": 70,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            5
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:00:13.800Z",
+          "pair_index": 2,
+          "value": 30
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15000,
+          "timestamp": "2026-12-01T15:00:16.000Z",
+          "pair_index": 2,
+          "positions": [
+            13,
+            15
+          ],
+          "displayed_positions": [
+            14,
+            16
+          ],
+          "likelihood_a_higher": 30,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            5
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:00:16.700Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 0,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-1",
+      "is_practice": false,
+      "trial_number": 1,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        7,
+        6,
+        8,
+        3,
+        7,
+        8,
+        9,
+        5,
+        7,
+        8,
+        8,
+        2,
+        8,
+        9,
+        0,
+        10,
+        4,
+        2,
+        1,
+        8
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:1",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        0,
+        19,
+        1,
+        18,
+        2,
+        17,
+        3,
+        16
+      ],
+      "revealed_values": [
+        7,
+        8,
+        6,
+        1,
+        8,
+        2,
+        3,
+        4
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            12,
+            15
+          ],
+          "displayed_positions": [
+            13,
+            16
+          ],
+          "likelihood_a_higher": 60,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            8,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            6,
+            10
+          ],
+          "displayed_positions": [
+            7,
+            11
+          ],
+          "likelihood_a_higher": 40,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            8
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            7,
+            14
+          ],
+          "displayed_positions": [
+            8,
+            15
+          ],
+          "likelihood_a_higher": 50,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            0
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:00:16.700Z",
+      "completed_at": "2026-12-01T15:00:33.100Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:00:17.400Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:00:18.100Z",
+          "position": 0,
+          "displayed_position": 1,
+          "value": 7,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:00:18.800Z",
+          "position": 19,
+          "displayed_position": 20,
+          "value": 8,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:00:19.500Z",
+          "position": 1,
+          "displayed_position": 2,
+          "value": 6,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:00:20.200Z",
+          "position": 18,
+          "displayed_position": 19,
+          "value": 1,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:00:20.900Z",
+          "position": 2,
+          "displayed_position": 3,
+          "value": 8,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:00:21.600Z",
+          "position": 17,
+          "displayed_position": 18,
+          "value": 2,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:00:22.300Z",
+          "position": 3,
+          "displayed_position": 4,
+          "value": 3,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:00:23.000Z",
+          "position": 16,
+          "displayed_position": 17,
+          "value": 4,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:00:23.700Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:00:24.400Z",
+          "pair_index": 0,
+          "value": 60
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:00:26.600Z",
+          "pair_index": 0,
+          "positions": [
+            12,
+            15
+          ],
+          "displayed_positions": [
+            13,
+            16
+          ],
+          "likelihood_a_higher": 60,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            8,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:00:27.300Z",
+          "pair_index": 1,
+          "value": 40
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:00:29.500Z",
+          "pair_index": 1,
+          "positions": [
+            6,
+            10
+          ],
+          "displayed_positions": [
+            7,
+            11
+          ],
+          "likelihood_a_higher": 40,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            8
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:00:30.200Z",
+          "pair_index": 2,
+          "value": 50
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:00:32.400Z",
+          "pair_index": 2,
+          "positions": [
+            7,
+            14
+          ],
+          "displayed_positions": [
+            8,
+            15
+          ],
+          "likelihood_a_higher": 50,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            0
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:00:33.100Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 1,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-2",
+      "is_practice": false,
+      "trial_number": 2,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        2,
+        2,
+        8,
+        4,
+        2,
+        6,
+        4,
+        9,
+        2,
+        4,
+        9,
+        6,
+        10,
+        6,
+        5,
+        4,
+        1,
+        3,
+        10,
+        8
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:2",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        19,
+        0,
+        18,
+        1,
+        17,
+        2,
+        16,
+        3
+      ],
+      "revealed_values": [
+        8,
+        2,
+        10,
+        2,
+        3,
+        8,
+        1,
+        4
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            5,
+            15
+          ],
+          "displayed_positions": [
+            6,
+            16
+          ],
+          "likelihood_a_higher": 20,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            6,
+            4
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            7,
+            12
+          ],
+          "displayed_positions": [
+            8,
+            13
+          ],
+          "likelihood_a_higher": 80,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            8,
+            4
+          ],
+          "displayed_positions": [
+            9,
+            5
+          ],
+          "likelihood_a_higher": 65,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            2,
+            2
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:00:33.100Z",
+      "completed_at": "2026-12-01T15:00:49.500Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:00:33.800Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:00:34.500Z",
+          "position": 19,
+          "displayed_position": 20,
+          "value": 8,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:00:35.200Z",
+          "position": 0,
+          "displayed_position": 1,
+          "value": 2,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:00:35.900Z",
+          "position": 18,
+          "displayed_position": 19,
+          "value": 10,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:00:36.600Z",
+          "position": 1,
+          "displayed_position": 2,
+          "value": 2,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:00:37.300Z",
+          "position": 17,
+          "displayed_position": 18,
+          "value": 3,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:00:38.000Z",
+          "position": 2,
+          "displayed_position": 3,
+          "value": 8,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:00:38.700Z",
+          "position": 16,
+          "displayed_position": 17,
+          "value": 1,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:00:39.400Z",
+          "position": 3,
+          "displayed_position": 4,
+          "value": 4,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:00:40.100Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:00:40.800Z",
+          "pair_index": 0,
+          "value": 20
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:00:43.000Z",
+          "pair_index": 0,
+          "positions": [
+            5,
+            15
+          ],
+          "displayed_positions": [
+            6,
+            16
+          ],
+          "likelihood_a_higher": 20,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            6,
+            4
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:00:43.700Z",
+          "pair_index": 1,
+          "value": 80
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:00:45.900Z",
+          "pair_index": 1,
+          "positions": [
+            7,
+            12
+          ],
+          "displayed_positions": [
+            8,
+            13
+          ],
+          "likelihood_a_higher": 80,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:00:46.600Z",
+          "pair_index": 2,
+          "value": 65
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:00:48.800Z",
+          "pair_index": 2,
+          "positions": [
+            8,
+            4
+          ],
+          "displayed_positions": [
+            9,
+            5
+          ],
+          "likelihood_a_higher": 65,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            2,
+            2
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:00:49.500Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 2,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-3",
+      "is_practice": false,
+      "trial_number": 3,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        1,
+        5,
+        10,
+        2,
+        5,
+        0,
+        10,
+        2,
+        8,
+        8,
+        3,
+        10,
+        8,
+        8,
+        7,
+        8,
+        8,
+        7,
+        0,
+        5
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:3",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "revealed_values": [
+        1,
+        5,
+        10,
+        2,
+        5,
+        0,
+        10,
+        2
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            15,
+            10
+          ],
+          "displayed_positions": [
+            16,
+            11
+          ],
+          "likelihood_a_higher": 35,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            8,
+            3
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            19,
+            8
+          ],
+          "displayed_positions": [
+            20,
+            9
+          ],
+          "likelihood_a_higher": 70,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            8
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            14,
+            17
+          ],
+          "displayed_positions": [
+            15,
+            18
+          ],
+          "likelihood_a_higher": 90,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            7,
+            7
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:00:49.500Z",
+      "completed_at": "2026-12-01T15:01:05.900Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:00:50.200Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:00:50.900Z",
+          "position": 0,
+          "displayed_position": 1,
+          "value": 1,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:00:51.600Z",
+          "position": 1,
+          "displayed_position": 2,
+          "value": 5,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:00:52.300Z",
+          "position": 2,
+          "displayed_position": 3,
+          "value": 10,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:00:53.000Z",
+          "position": 3,
+          "displayed_position": 4,
+          "value": 2,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:00:53.700Z",
+          "position": 4,
+          "displayed_position": 5,
+          "value": 5,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:00:54.400Z",
+          "position": 5,
+          "displayed_position": 6,
+          "value": 0,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:00:55.100Z",
+          "position": 6,
+          "displayed_position": 7,
+          "value": 10,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:00:55.800Z",
+          "position": 7,
+          "displayed_position": 8,
+          "value": 2,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:00:56.500Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:00:57.200Z",
+          "pair_index": 0,
+          "value": 35
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:00:59.400Z",
+          "pair_index": 0,
+          "positions": [
+            15,
+            10
+          ],
+          "displayed_positions": [
+            16,
+            11
+          ],
+          "likelihood_a_higher": 35,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            8,
+            3
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:01:00.100Z",
+          "pair_index": 1,
+          "value": 70
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:01:02.300Z",
+          "pair_index": 1,
+          "positions": [
+            19,
+            8
+          ],
+          "displayed_positions": [
+            20,
+            9
+          ],
+          "likelihood_a_higher": 70,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            8
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:01:03.000Z",
+          "pair_index": 2,
+          "value": 90
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:01:05.200Z",
+          "pair_index": 2,
+          "positions": [
+            14,
+            17
+          ],
+          "displayed_positions": [
+            15,
+            18
+          ],
+          "likelihood_a_higher": 90,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            7,
+            7
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:01:05.900Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 3,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-4",
+      "is_practice": false,
+      "trial_number": 4,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        9,
+        1,
+        5,
+        9,
+        3,
+        5,
+        7,
+        2,
+        9,
+        5,
+        8,
+        5,
+        5,
+        3,
+        4,
+        10,
+        1,
+        3,
+        7,
+        7
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:4",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12
+      ],
+      "revealed_values": [
+        7,
+        7,
+        3,
+        1,
+        10,
+        4,
+        3,
+        5
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            8,
+            11
+          ],
+          "displayed_positions": [
+            9,
+            12
+          ],
+          "likelihood_a_higher": 45,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            5
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            0,
+            1
+          ],
+          "displayed_positions": [
+            1,
+            2
+          ],
+          "likelihood_a_higher": 55,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            1
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            6,
+            9
+          ],
+          "displayed_positions": [
+            7,
+            10
+          ],
+          "likelihood_a_higher": 5,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            7,
+            5
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:01:05.900Z",
+      "completed_at": "2026-12-01T15:01:22.300Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:01:06.600Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:01:07.300Z",
+          "position": 19,
+          "displayed_position": 20,
+          "value": 7,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:01:08.000Z",
+          "position": 18,
+          "displayed_position": 19,
+          "value": 7,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:01:08.700Z",
+          "position": 17,
+          "displayed_position": 18,
+          "value": 3,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:01:09.400Z",
+          "position": 16,
+          "displayed_position": 17,
+          "value": 1,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:01:10.100Z",
+          "position": 15,
+          "displayed_position": 16,
+          "value": 10,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:01:10.800Z",
+          "position": 14,
+          "displayed_position": 15,
+          "value": 4,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:01:11.500Z",
+          "position": 13,
+          "displayed_position": 14,
+          "value": 3,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:01:12.200Z",
+          "position": 12,
+          "displayed_position": 13,
+          "value": 5,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:01:12.900Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:01:13.600Z",
+          "pair_index": 0,
+          "value": 45
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:01:15.800Z",
+          "pair_index": 0,
+          "positions": [
+            8,
+            11
+          ],
+          "displayed_positions": [
+            9,
+            12
+          ],
+          "likelihood_a_higher": 45,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            5
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:01:16.500Z",
+          "pair_index": 1,
+          "value": 55
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:01:18.700Z",
+          "pair_index": 1,
+          "positions": [
+            0,
+            1
+          ],
+          "displayed_positions": [
+            1,
+            2
+          ],
+          "likelihood_a_higher": 55,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            1
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:01:19.400Z",
+          "pair_index": 2,
+          "value": 5
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:01:21.600Z",
+          "pair_index": 2,
+          "positions": [
+            6,
+            9
+          ],
+          "displayed_positions": [
+            7,
+            10
+          ],
+          "likelihood_a_higher": 5,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            7,
+            5
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:01:22.300Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 4,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-5",
+      "is_practice": false,
+      "trial_number": 5,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        3,
+        0,
+        10,
+        2,
+        3,
+        6,
+        8,
+        0,
+        9,
+        3,
+        1,
+        7,
+        3,
+        1,
+        10,
+        9,
+        7,
+        7,
+        0,
+        6
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:5",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        10,
+        9,
+        11,
+        8,
+        12,
+        7,
+        13,
+        6
+      ],
+      "revealed_values": [
+        1,
+        3,
+        7,
+        9,
+        3,
+        0,
+        1,
+        8
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            3,
+            5
+          ],
+          "displayed_positions": [
+            4,
+            6
+          ],
+          "likelihood_a_higher": 95,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            2,
+            6
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            16,
+            19
+          ],
+          "displayed_positions": [
+            17,
+            20
+          ],
+          "likelihood_a_higher": 15,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            7,
+            6
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            4,
+            18
+          ],
+          "displayed_positions": [
+            5,
+            19
+          ],
+          "likelihood_a_higher": 25,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            3,
+            0
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:01:22.300Z",
+      "completed_at": "2026-12-01T15:01:38.700Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:01:23.000Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:01:23.700Z",
+          "position": 10,
+          "displayed_position": 11,
+          "value": 1,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:01:24.400Z",
+          "position": 9,
+          "displayed_position": 10,
+          "value": 3,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:01:25.100Z",
+          "position": 11,
+          "displayed_position": 12,
+          "value": 7,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:01:25.800Z",
+          "position": 8,
+          "displayed_position": 9,
+          "value": 9,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:01:26.500Z",
+          "position": 12,
+          "displayed_position": 13,
+          "value": 3,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:01:27.200Z",
+          "position": 7,
+          "displayed_position": 8,
+          "value": 0,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:01:27.900Z",
+          "position": 13,
+          "displayed_position": 14,
+          "value": 1,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:01:28.600Z",
+          "position": 6,
+          "displayed_position": 7,
+          "value": 8,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:01:29.300Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:01:30.000Z",
+          "pair_index": 0,
+          "value": 95
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:01:32.200Z",
+          "pair_index": 0,
+          "positions": [
+            3,
+            5
+          ],
+          "displayed_positions": [
+            4,
+            6
+          ],
+          "likelihood_a_higher": 95,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            2,
+            6
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:01:32.900Z",
+          "pair_index": 1,
+          "value": 15
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:01:35.100Z",
+          "pair_index": 1,
+          "positions": [
+            16,
+            19
+          ],
+          "displayed_positions": [
+            17,
+            20
+          ],
+          "likelihood_a_higher": 15,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            7,
+            6
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:01:35.800Z",
+          "pair_index": 2,
+          "value": 25
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:01:38.000Z",
+          "pair_index": 2,
+          "positions": [
+            4,
+            18
+          ],
+          "displayed_positions": [
+            5,
+            19
+          ],
+          "likelihood_a_higher": 25,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            3,
+            0
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:01:38.700Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 5,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-6",
+      "is_practice": false,
+      "trial_number": 6,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        2,
+        0,
+        8,
+        3,
+        10,
+        5,
+        10,
+        1,
+        3,
+        5,
+        3,
+        1,
+        4,
+        0,
+        9,
+        9,
+        9,
+        3,
+        8,
+        2
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:6",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        16,
+        3,
+        17,
+        2,
+        18,
+        1,
+        19,
+        0
+      ],
+      "revealed_values": [
+        9,
+        3,
+        3,
+        8,
+        8,
+        0,
+        2,
+        2
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            8,
+            11
+          ],
+          "displayed_positions": [
+            9,
+            12
+          ],
+          "likelihood_a_higher": 60,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            3,
+            1
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            9,
+            13
+          ],
+          "displayed_positions": [
+            10,
+            14
+          ],
+          "likelihood_a_higher": 40,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            0
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            12,
+            4
+          ],
+          "displayed_positions": [
+            13,
+            5
+          ],
+          "likelihood_a_higher": 50,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            4,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:01:38.700Z",
+      "completed_at": "2026-12-01T15:01:55.100Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:01:39.400Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:01:40.100Z",
+          "position": 16,
+          "displayed_position": 17,
+          "value": 9,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:01:40.800Z",
+          "position": 3,
+          "displayed_position": 4,
+          "value": 3,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:01:41.500Z",
+          "position": 17,
+          "displayed_position": 18,
+          "value": 3,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:01:42.200Z",
+          "position": 2,
+          "displayed_position": 3,
+          "value": 8,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:01:42.900Z",
+          "position": 18,
+          "displayed_position": 19,
+          "value": 8,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:01:43.600Z",
+          "position": 1,
+          "displayed_position": 2,
+          "value": 0,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:01:44.300Z",
+          "position": 19,
+          "displayed_position": 20,
+          "value": 2,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:01:45.000Z",
+          "position": 0,
+          "displayed_position": 1,
+          "value": 2,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:01:45.700Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:01:46.400Z",
+          "pair_index": 0,
+          "value": 60
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:01:48.600Z",
+          "pair_index": 0,
+          "positions": [
+            8,
+            11
+          ],
+          "displayed_positions": [
+            9,
+            12
+          ],
+          "likelihood_a_higher": 60,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            3,
+            1
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:01:49.300Z",
+          "pair_index": 1,
+          "value": 40
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:01:51.500Z",
+          "pair_index": 1,
+          "positions": [
+            9,
+            13
+          ],
+          "displayed_positions": [
+            10,
+            14
+          ],
+          "likelihood_a_higher": 40,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            0
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:01:52.200Z",
+          "pair_index": 2,
+          "value": 50
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:01:54.400Z",
+          "pair_index": 2,
+          "positions": [
+            12,
+            4
+          ],
+          "displayed_positions": [
+            13,
+            5
+          ],
+          "likelihood_a_higher": 50,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            4,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:01:55.100Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 6,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-7",
+      "is_practice": false,
+      "trial_number": 7,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        0,
+        2,
+        10,
+        9,
+        5,
+        4,
+        5,
+        10,
+        5,
+        0,
+        5,
+        10,
+        1,
+        4,
+        4,
+        1,
+        8,
+        7,
+        6,
+        6
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:7",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        3,
+        16,
+        2,
+        17,
+        1,
+        18,
+        0,
+        19
+      ],
+      "revealed_values": [
+        9,
+        8,
+        10,
+        7,
+        2,
+        6,
+        0,
+        6
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            15,
+            13
+          ],
+          "displayed_positions": [
+            16,
+            14
+          ],
+          "likelihood_a_higher": 20,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            1,
+            4
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            9,
+            8
+          ],
+          "displayed_positions": [
+            10,
+            9
+          ],
+          "likelihood_a_higher": 80,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            0,
+            5
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            7,
+            4
+          ],
+          "displayed_positions": [
+            8,
+            5
+          ],
+          "likelihood_a_higher": 65,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            10,
+            5
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:01:55.100Z",
+      "completed_at": "2026-12-01T15:02:11.500Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:01:55.800Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:01:56.500Z",
+          "position": 3,
+          "displayed_position": 4,
+          "value": 9,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:01:57.200Z",
+          "position": 16,
+          "displayed_position": 17,
+          "value": 8,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:01:57.900Z",
+          "position": 2,
+          "displayed_position": 3,
+          "value": 10,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:01:58.600Z",
+          "position": 17,
+          "displayed_position": 18,
+          "value": 7,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:01:59.300Z",
+          "position": 1,
+          "displayed_position": 2,
+          "value": 2,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:02:00.000Z",
+          "position": 18,
+          "displayed_position": 19,
+          "value": 6,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:02:00.700Z",
+          "position": 0,
+          "displayed_position": 1,
+          "value": 0,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:02:01.400Z",
+          "position": 19,
+          "displayed_position": 20,
+          "value": 6,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:02:02.100Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:02:02.800Z",
+          "pair_index": 0,
+          "value": 20
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:02:05.000Z",
+          "pair_index": 0,
+          "positions": [
+            15,
+            13
+          ],
+          "displayed_positions": [
+            16,
+            14
+          ],
+          "likelihood_a_higher": 20,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            1,
+            4
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:02:05.700Z",
+          "pair_index": 1,
+          "value": 80
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:02:07.900Z",
+          "pair_index": 1,
+          "positions": [
+            9,
+            8
+          ],
+          "displayed_positions": [
+            10,
+            9
+          ],
+          "likelihood_a_higher": 80,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            0,
+            5
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:02:08.600Z",
+          "pair_index": 2,
+          "value": 65
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:02:10.800Z",
+          "pair_index": 2,
+          "positions": [
+            7,
+            4
+          ],
+          "displayed_positions": [
+            8,
+            5
+          ],
+          "likelihood_a_higher": 65,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            10,
+            5
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:02:11.500Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 7,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-8",
+      "is_practice": false,
+      "trial_number": 8,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        8,
+        7,
+        8,
+        6,
+        7,
+        4,
+        9,
+        4,
+        3,
+        7,
+        3,
+        10,
+        1,
+        10,
+        9,
+        4,
+        4,
+        10,
+        10,
+        0
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:8",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "revealed_values": [
+        4,
+        9,
+        4,
+        7,
+        6,
+        8,
+        7,
+        8
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            19,
+            13
+          ],
+          "displayed_positions": [
+            20,
+            14
+          ],
+          "likelihood_a_higher": 35,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            0,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            14,
+            15
+          ],
+          "displayed_positions": [
+            15,
+            16
+          ],
+          "likelihood_a_higher": 70,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            4
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            16,
+            18
+          ],
+          "displayed_positions": [
+            17,
+            19
+          ],
+          "likelihood_a_higher": 90,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            4,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:02:11.500Z",
+      "completed_at": "2026-12-01T15:02:27.900Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:02:12.200Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:02:12.900Z",
+          "position": 7,
+          "displayed_position": 8,
+          "value": 4,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:02:13.600Z",
+          "position": 6,
+          "displayed_position": 7,
+          "value": 9,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:02:14.300Z",
+          "position": 5,
+          "displayed_position": 6,
+          "value": 4,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:02:15.000Z",
+          "position": 4,
+          "displayed_position": 5,
+          "value": 7,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:02:15.700Z",
+          "position": 3,
+          "displayed_position": 4,
+          "value": 6,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:02:16.400Z",
+          "position": 2,
+          "displayed_position": 3,
+          "value": 8,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:02:17.100Z",
+          "position": 1,
+          "displayed_position": 2,
+          "value": 7,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:02:17.800Z",
+          "position": 0,
+          "displayed_position": 1,
+          "value": 8,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:02:18.500Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:02:19.200Z",
+          "pair_index": 0,
+          "value": 35
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:02:21.400Z",
+          "pair_index": 0,
+          "positions": [
+            19,
+            13
+          ],
+          "displayed_positions": [
+            20,
+            14
+          ],
+          "likelihood_a_higher": 35,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            0,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:02:22.100Z",
+          "pair_index": 1,
+          "value": 70
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:02:24.300Z",
+          "pair_index": 1,
+          "positions": [
+            14,
+            15
+          ],
+          "displayed_positions": [
+            15,
+            16
+          ],
+          "likelihood_a_higher": 70,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            9,
+            4
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:02:25.000Z",
+          "pair_index": 2,
+          "value": 90
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:02:27.200Z",
+          "pair_index": 2,
+          "positions": [
+            16,
+            18
+          ],
+          "displayed_positions": [
+            17,
+            19
+          ],
+          "likelihood_a_higher": 90,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            4,
+            10
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:02:27.900Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 8,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-9",
+      "is_practice": false,
+      "trial_number": 9,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        7,
+        0,
+        0,
+        9,
+        8,
+        0,
+        3,
+        8,
+        7,
+        0,
+        7,
+        8,
+        5,
+        3,
+        1,
+        3,
+        1,
+        9,
+        1,
+        6
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:9",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "revealed_values": [
+        5,
+        3,
+        1,
+        3,
+        1,
+        9,
+        1,
+        6
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            1,
+            11
+          ],
+          "displayed_positions": [
+            2,
+            12
+          ],
+          "likelihood_a_higher": 45,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            0,
+            8
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            10,
+            8
+          ],
+          "displayed_positions": [
+            11,
+            9
+          ],
+          "likelihood_a_higher": 55,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            7,
+            7
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            2,
+            3
+          ],
+          "displayed_positions": [
+            3,
+            4
+          ],
+          "likelihood_a_higher": 5,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            0,
+            9
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:02:27.900Z",
+      "completed_at": "2026-12-01T15:02:44.300Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:02:28.600Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:02:29.300Z",
+          "position": 12,
+          "displayed_position": 13,
+          "value": 5,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:02:30.000Z",
+          "position": 13,
+          "displayed_position": 14,
+          "value": 3,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:02:30.700Z",
+          "position": 14,
+          "displayed_position": 15,
+          "value": 1,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:02:31.400Z",
+          "position": 15,
+          "displayed_position": 16,
+          "value": 3,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:02:32.100Z",
+          "position": 16,
+          "displayed_position": 17,
+          "value": 1,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:02:32.800Z",
+          "position": 17,
+          "displayed_position": 18,
+          "value": 9,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:02:33.500Z",
+          "position": 18,
+          "displayed_position": 19,
+          "value": 1,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:02:34.200Z",
+          "position": 19,
+          "displayed_position": 20,
+          "value": 6,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            19
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:02:34.900Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:02:35.600Z",
+          "pair_index": 0,
+          "value": 45
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:02:37.800Z",
+          "pair_index": 0,
+          "positions": [
+            1,
+            11
+          ],
+          "displayed_positions": [
+            2,
+            12
+          ],
+          "likelihood_a_higher": 45,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            0,
+            8
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:02:38.500Z",
+          "pair_index": 1,
+          "value": 55
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:02:40.700Z",
+          "pair_index": 1,
+          "positions": [
+            10,
+            8
+          ],
+          "displayed_positions": [
+            11,
+            9
+          ],
+          "likelihood_a_higher": 55,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            7,
+            7
+          ],
+          "a_higher": false,
+          "tie": true,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:02:41.400Z",
+          "pair_index": 2,
+          "value": 5
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:02:43.600Z",
+          "pair_index": 2,
+          "positions": [
+            2,
+            3
+          ],
+          "displayed_positions": [
+            3,
+            4
+          ],
+          "likelihood_a_higher": 5,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            0,
+            9
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:02:44.300Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 9,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    },
+    {
+      "trial_id": "trial-10",
+      "is_practice": false,
+      "trial_number": 10,
+      "condition": "random",
+      "tape_length": 20,
+      "rule": null,
+      "true_values": [
+        0,
+        9,
+        3,
+        4,
+        5,
+        6,
+        3,
+        4,
+        9,
+        0,
+        1,
+        7,
+        9,
+        5,
+        5,
+        10,
+        1,
+        2,
+        6,
+        8
+      ],
+      "trial_seed": "fixture-a1b2c3d4-0000-4000-8000-000000000002:10",
+      "max_examples": 8,
+      "reveal_budget_fraction": 0.4,
+      "examples_seen": 8,
+      "reveal_order": [
+        6,
+        13,
+        7,
+        12,
+        8,
+        11,
+        9,
+        10
+      ],
+      "revealed_values": [
+        3,
+        5,
+        4,
+        9,
+        9,
+        7,
+        0,
+        1
+      ],
+      "test_type": "likelihood_comparison",
+      "comparisons": [
+        {
+          "pair_index": 0,
+          "positions": [
+            3,
+            2
+          ],
+          "displayed_positions": [
+            4,
+            3
+          ],
+          "likelihood_a_higher": 95,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            4,
+            3
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 1,
+          "positions": [
+            18,
+            1
+          ],
+          "displayed_positions": [
+            19,
+            2
+          ],
+          "likelihood_a_higher": 15,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            6,
+            9
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "pair_index": 2,
+          "positions": [
+            14,
+            16
+          ],
+          "displayed_positions": [
+            15,
+            17
+          ],
+          "likelihood_a_higher": 25,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            1
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        }
+      ],
+      "learning_rt_ms": 6300,
+      "comparison_rt_ms": 9400,
+      "rt": 16400,
+      "started_at": "2026-12-01T15:02:44.300Z",
+      "completed_at": "2026-12-01T15:03:00.700Z",
+      "events": [
+        {
+          "type": "trial_start",
+          "elapsed_ms": 700,
+          "timestamp": "2026-12-01T15:02:45.000Z",
+          "phase": "learn"
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 1400,
+          "timestamp": "2026-12-01T15:02:45.700Z",
+          "position": 6,
+          "displayed_position": 7,
+          "value": 3,
+          "examples_before": 0,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2100,
+          "timestamp": "2026-12-01T15:02:46.400Z",
+          "position": 13,
+          "displayed_position": 14,
+          "value": 5,
+          "examples_before": 1,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 2800,
+          "timestamp": "2026-12-01T15:02:47.100Z",
+          "position": 7,
+          "displayed_position": 8,
+          "value": 4,
+          "examples_before": 2,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 3500,
+          "timestamp": "2026-12-01T15:02:47.800Z",
+          "position": 12,
+          "displayed_position": 13,
+          "value": 9,
+          "examples_before": 3,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4200,
+          "timestamp": "2026-12-01T15:02:48.500Z",
+          "position": 8,
+          "displayed_position": 9,
+          "value": 9,
+          "examples_before": 4,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 4900,
+          "timestamp": "2026-12-01T15:02:49.200Z",
+          "position": 11,
+          "displayed_position": 12,
+          "value": 7,
+          "examples_before": 5,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 5600,
+          "timestamp": "2026-12-01T15:02:49.900Z",
+          "position": 9,
+          "displayed_position": 10,
+          "value": 0,
+          "examples_before": 6,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            9,
+            10,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveal",
+          "elapsed_ms": 6300,
+          "timestamp": "2026-12-01T15:02:50.600Z",
+          "position": 10,
+          "displayed_position": 11,
+          "value": 1,
+          "examples_before": 7,
+          "input_mode": "pointer",
+          "available_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "type": "reveals_complete",
+          "elapsed_ms": 7000,
+          "timestamp": "2026-12-01T15:02:51.300Z",
+          "examples_seen": 8
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 7700,
+          "timestamp": "2026-12-01T15:02:52.000Z",
+          "pair_index": 0,
+          "value": 95
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 9900,
+          "timestamp": "2026-12-01T15:02:54.200Z",
+          "pair_index": 0,
+          "positions": [
+            3,
+            2
+          ],
+          "displayed_positions": [
+            4,
+            3
+          ],
+          "likelihood_a_higher": 95,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            4,
+            3
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 10600,
+          "timestamp": "2026-12-01T15:02:54.900Z",
+          "pair_index": 1,
+          "value": 15
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 12800,
+          "timestamp": "2026-12-01T15:02:57.100Z",
+          "pair_index": 1,
+          "positions": [
+            18,
+            1
+          ],
+          "displayed_positions": [
+            19,
+            2
+          ],
+          "likelihood_a_higher": 15,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            6,
+            9
+          ],
+          "a_higher": false,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "likelihood_adjust",
+          "elapsed_ms": 13500,
+          "timestamp": "2026-12-01T15:02:57.800Z",
+          "pair_index": 2,
+          "value": 25
+        },
+        {
+          "type": "comparison_response",
+          "elapsed_ms": 15700,
+          "timestamp": "2026-12-01T15:03:00.000Z",
+          "pair_index": 2,
+          "positions": [
+            14,
+            16
+          ],
+          "displayed_positions": [
+            15,
+            17
+          ],
+          "likelihood_a_higher": 25,
+          "slider_start": 50,
+          "adjustments": 1,
+          "actual_values": [
+            5,
+            1
+          ],
+          "a_higher": true,
+          "tie": false,
+          "rt_ms": 2200
+        },
+        {
+          "type": "trial_complete",
+          "elapsed_ms": 16400,
+          "timestamp": "2026-12-01T15:03:00.700Z"
+        }
+      ],
+      "trial_type": "tape-learning",
+      "trial_index": 10,
+      "plugin_version": "0.7.1",
+      "session_id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "participant_id": "P-EDGES",
+      "experiment_version": "0.7.1"
+    }
+  ],
+  "checkpoints": {},
+  "complete": true,
+  "started_at": "2026-12-01T15:00:00.000Z",
+  "environment": {
+    "user_agent": "fixture",
+    "viewport": {
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "completed_at": "2026-12-01T15:03:00.700Z",
+  "updated_at": "2026-12-01T15:03:00.700Z",
+  "export_at": "2026-12-01T15:03:05.700Z"
+}

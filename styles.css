@@ -1,0 +1,299 @@
+/* same look as the thesis experiment */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: white;
+  color: black;
+}
+
+#experiment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  padding: 40px 20px;
+  overflow: visible;
+  text-align: center;
+}
+
+.jspsych-content-wrapper {
+  width: 100%;
+  min-width: 0;
+}
+
+.jspsych-content {
+  width: 100%;
+  max-width: 100%;
+  margin: auto;
+}
+
+.instructions, .completion {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+}
+
+.instructions h1 {
+  margin-top: 0;
+}
+
+.instruction-text {
+  text-align: left;
+  line-height: 1.6;
+}
+
+.high-value {
+  color: #2e7d32;
+}
+
+.medium-value {
+  color: #997000;
+}
+
+.zero-value {
+  color: #c62828;
+}
+
+.muted, .status, .session-ref {
+  color: #888;
+}
+
+.muted, .session-ref {
+  font-size: 15px;
+}
+
+.session-ref {
+  overflow-wrap: anywhere;
+}
+
+.saved-session {
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #ccc;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.jspsych-btn:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+#start-form {
+  margin-top: 30px;
+}
+
+#start-form label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+#participant {
+  width: 240px;
+  max-width: 100%;
+}
+
+input[type="text"] {
+  max-width: 100%;
+  padding: 6px;
+  font: inherit;
+  background: white;
+  color: black;
+  border: 1px solid #aaa;
+  border-radius: 2px;
+}
+
+.trial-label {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.example-limit {
+  margin: 0 0 10px;
+}
+
+.task-instructions {
+  max-width: 650px;
+  margin: 20px auto;
+}
+
+.tape-scroll {
+  width: 100%;
+  overflow-x: auto;
+  padding: 6px 0 10px;
+  margin: 20px 0;
+}
+
+.tape {
+  display: flex;
+  gap: 2px;
+  width: max-content;
+  margin: 0 auto;
+}
+
+.cell-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 60px;
+}
+
+.cell-index {
+  font-size: 12px;
+  line-height: 18px;
+  color: #888;
+}
+
+.tape-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: 1px solid #ccc;
+  border-radius: 0;
+  background: white;
+  color: black;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+.tape-cell:hover:not(:disabled) {
+  opacity: 0.8;
+}
+
+.tape-cell:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.tape-cell.revealed {
+  color: white;
+}
+
+.tape-cell.high {
+  background: #4CAF50;
+}
+
+.tape-cell.medium {
+  background: #FFC107;
+  color: black;
+}
+
+.tape-cell.zero {
+  background: #f44336;
+}
+
+.tape-cell.probe {
+  border: 2px solid black;
+}
+
+.tape-cell:focus-visible {
+  outline: 2px solid black;
+  outline-offset: 2px;
+}
+
+.likelihood {
+  width: 100%;
+  max-width: 480px;
+  margin: 25px auto 0;
+}
+
+.likelihood input[type="range"] {
+  display: block;
+  width: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.likelihood-scale {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.likelihood-scale span:first-child {
+  text-align: left;
+}
+
+.likelihood-scale span:last-child {
+  text-align: right;
+}
+
+.likelihood-scale output {
+  font-size: 24px;
+  font-weight: bold;
+  color: black;
+}
+
+.status {
+  min-height: 30px;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.error {
+  color: #c62828;
+}
+
+#storage-banner, .error-notice {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 10px;
+  background: white;
+  border-bottom: 1px solid #c62828;
+  font-family: 'Open Sans', 'Arial', sans-serif;
+  text-align: center;
+}
+
+.error:empty {
+  display: none;
+}
+
+.result-table {
+  border-collapse: collapse;
+  max-width: 650px;
+  width: 100%;
+  margin: 25px auto;
+}
+
+.result-table th, .result-table td {
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  #experiment {
+    padding: 25px 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tape-cell {
+    transition: none;
+  }
+}

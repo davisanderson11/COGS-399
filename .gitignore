@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+*.log
+output/
+tmp/
+*.npz
+data/
+/tape-learning-*.json
+/tape-learning-*.csv
+devtools/cluster_host.txt
